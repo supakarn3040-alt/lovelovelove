@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172c3b">
+  <meta name="description" content="จดหมายฉบับหนึ่งที่อยากให้เธอได้อ่าน">
+  <title>กลับมาดีกันนะ ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Mali:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="login-screen" class="login-wrap">
+      <div class="login-card">
+        <p class="eyebrow">A LITTLE LETTER FOR YOU</p>
+        <h1>To me, U are perfect</h1>
+        <p class="login-note">Not someone, U Kub</p>
+        <p class="login-whisper">ไปหยิบทิชชู่มาเร็วเผื่อน้ำตาหยด คิคิ</p>
+        <form id="login-form">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" placeholder="Username" required>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Password" required>
+          <p id="login-error" class="error" aria-live="polite"></p>
+          <button class="primary-button" type="submit">เปิดจดหมาย <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section id="site-screen" class="hidden">
+      <header class="topbar">
+        <div class="song-control">
+          <span class="song-name">ของขวัญ</span>
+          <button id="stop-song" type="button" class="stop-button">หยุดเพลง</button>
+        </div>
+        <audio id="song" src="assets/our-song.mp3" preload="auto" loop></audio>
+      </header>
+
+      <section id="choice-page" class="choice-wrap">
+        <p class="eyebrow">ONE QUESTION, FROM MY HEART</p>
+        <h1>เลือกเลยหมูเด้ง</h1>
+        <p class="choice-subtitle">Import that anyone can make U smile again kub 💗</p>
+        <p class="choice-prompt">จิ้มๆเร็วหมู ไม่ว่าจะอะไร เค้าไม่เสียดายที่เคยรักแก</p>
+        <div class="choice-buttons">
+          <button id="yes-choice" class="primary-button choice-option" type="button"><span>กลับมาดีกานนนน</span><small>♡ maybe, one more time</small></button>
+          <button id="no-choice" class="quiet-button choice-option" type="button"><span>พอแค่ตรงนี้</span><small>with all my love</small></button>
+        </div>
+        <p class="tiny-note">ไม่ว่าจะเลือกแบบไหน ขอให้มั่นใจแล้วอย่าเสียดายในอนาคต ใช้ใจกับความรู้สึกเลือกนะ</p>
+      </section>
+
+      <section id="goodbye-page" class="message-page hidden">
+        <p class="eyebrow">A WISH FOR YOU</p>
+        <div class="message-card goodbye-card">
+          <h2>ขอให้เธอมีความสุขนะ</h2>
+          <p>ขอให้โชคดีนะเริ่มต้นใหม่ที่ดี ยิ้มเยอะๆ ขอให้เจอคนดีๆ รักมากนะะ ไว้เจอกันใหม่</p>
+        </div>
+        <button class="quiet-button back-choice" type="button">← กลับไปอ่านข้อความ</button>
+      </section>
+
+      <section id="letter-one" class="message-page hidden">
+        <nav class="page-nav" aria-label="หน้าจดหมาย">
+          <span class="active">01</span><i>♡</i><span>02</span>
+        </nav>
+        <header class="page-heading">
+          <p class="eyebrow">That every step of your journey holds meaning</p>
+          <h2>เค้าอยากกลับมากอดกัน</h2>
+          <p class="page-subtitle">Not someone, U Kub</p>
+        </header>
+        <article class="letter-card">
+          <p>เค้าไม่รู้ว่าการกลับมาครั้งนี้มันจะดีแค่ไหน มันจะจบแบบเดิมมั้ย อ้วนจะมีความสุขหรือป่าว เธอรู้มั้ยต่อให้แกจะไม่ชอบให้เราพูดว่าแกเป็นคนแรกของหลายๆอย่าง แต่เค้าอยากบอกอ้วนมากๆ ว่าแกคือคนแรกจริงๆที่เราตั้งใจรักได้มากขนาดนี้ แกได้ทุกอย่างที่เค้าให้น้องไม่ได้</p>
+          <p>บางเรื่องอาจจะเผลอกลับไปทำ แต่แกรู้มั้ยว่าบางอย่างเึค้าไม่ได้ตั้งใจเลย เค้าขอโทษในสิ่งที่เค้าพลาด เค้าอยากเป็นแฟนที่ดีให้แก ให้แกรู้สึกว่า แกภูมิใจที่มีเค้า แกไม่ได้เลือกผิดคน อยากทำให้ทุกๆอย่างมันดีขึ้น ไม่ใช่รู้สึกผิดกับสิ่งที่ผิดพลาดจากรักเก่า แต่ที่ทำให้เพราะอยากให้รักดีๆกับคนที่สมควรได้</p>
+          <p>เค้าอยู่กับแกความคิดเค้าเปลี่ยนไปหลายๆอย่างมาก เค้ารู้ในสิ่งที่เค้าพลาด เค้ารู้สึกผิดเค้ารู้ว่าแกเจออะไรมาบ้าง เค้าไม่ได้คิดจะนอกใจแกเลยนะ เค้ากับเพื่อนเป็นเพื่อนกันมาหลายปี มีพวกมันก็ดี แต่เค้าอยากมีแกมากกว่า เเล้วเค้าว่าเค้าเลือกถูก ที่เค้าจะเลือกแก</p>
+          <p>เค้ากลัวความเปลี่ยนแปลงเค้ามีแผลเรื่องนี้ง่ะ แต่เค้าไม่ได้ตัดสินแกหรอกเค้าแค่กลัว ว่ามันจะเกิดขึ้นอีก แต่ไม่เป็นไรหรอกเค้าไม่กลัวอะไรเเล้ว เค้ากลัวการไม่มีแกมากกว่า</p>
+          <p class="letter-sign">ไปกับเค้าต่อนะ ♡</p>
+        </article>
+        <div class="flip-hint"><span>✦</span> ลองแตะรูปดูนะค้าบ <span>✦</span></div>
+        <div class="photo-grid">
+          <button class="flip-card" type="button" aria-label="พลิกดูข้อความหลังรูปที่ 1">
+            <span class="flip-inner"><span class="flip-front"><img src="assets/photo-1.webp" alt="รูปความทรงจำของเรา"><span>Kao rak Fan</span></span><span class="flip-back">อยู่กับปาล์มนานๆนะหมูอ้วน<br><small>อยู่ไปเที่ยวด้วยนานๆ อยู่กินเตี๋ยวตอนดึกด้วยกันนานๆ ไปเที่ยวสวนสัตว์ด้วยกันบ่อยๆ</small></span></span>
+          </button>
+          <button class="flip-card" type="button" aria-label="พลิกดูข้อความหลังรูปที่ 2">
+            <span class="flip-inner"><span class="flip-front"><img src="assets/photo-2.webp" alt="รูปความทรงจำของเรา"><span>kigtung janggg</span></span><span class="flip-back">มาจุ๊บจุ๊บหน่อย<br><small>มากอด มาหอม มาจิ้มจิ้มพุงหน่อย หมั่นไส้</small></span></span>
+          </button>
+          <button class="flip-card" type="button" aria-label="พลิกดูข้อความหลังรูปที่ 3">
+            <span class="flip-inner"><span class="flip-front"><img src="assets/photo-3.webp" alt="รูปความทรงจำของเรา"><span>rak mak na</span></span><span class="flip-back">รักมากมากหน้าบูดตูดหมู<br><small>หน้าเหมือนหมูบูดเหมือนตูด นิสัยเหมือนหมาบ้าแต่รักที่สุด</small></span></span>
+          </button>
+        </div>
+        <div class="page-bottom"><span>01 / 02</span><button class="primary-button next-page" type="button">หน้าต่อไป →</button></div>
+      </section>
+
+      <section id="letter-two" class="message-page hidden">
+        <nav class="page-nav" aria-label="หน้าจดหมาย">
+          <span>01</span><i>♡</i><span class="active">02</span>
+        </nav>
+        <header class="page-heading">
+          <p class="eyebrow">Since our love ended,I can't love anyone else but u T T</p>
+          <h2>อยากโตไปกับแกนะ</h2>
+          <p class="page-subtitle">มาถึงหน้านี้แล้วไม่ปล่อยไปให้ใครรักละนะ จะรักต่อเอง</p>
+        </header>
+        <article class="letter-card">
+          <p>เค้าไม่รู้ว่าการเริ่มใหม่มันจะดีขึ้นหรือแย่ลง เเล้วเค้าจะเสียแกไปตอนไหนอีก เค้าไม่กลัวเเล้ว เค้าอยากโตไปกับแกนะ ภาพในหัวเค้ายังมีแกอยู่เลย นานแค่ไหนเค้าก็รอเจอแกได้ ขอแค่เป็นเธอเค้าทำได้หมดเลย ขออยู่รักต่อไปนานๆนะ</p>
+          <p>แกไม่ต้องรู้สึกผิดอะไรเลยนะไม่ต้องเสียใจเเล้ว แกดูพร้อมรักใครสักคนจริงๆนั่นเเหละ เค้าเชื่อว่าแกตั้งใจรัก เค้าเชื่อว่าแกรักเค้า เค้ามองออกเค้าเห็นมาตลอด เค้าไม่เคยเหนื่อยอะไรที่เป็นเรื่องของแกเลย เค้ารู้สึกว่าเค้าโชคดี ที่เค้ามีแกนะ</p>
+          <p>บางอย่างที่เค้าไม่เคยได้ เค้ารู้สึกดีที่เค้าได้จากแก เค้าไม่เคยได้รับ ไม่เคยรู้ว่ารักที่ดีมันเป็นยังไง ขอบคุณที่ทำให้รู้ รักมากๆนะ</p>
+          <p class="letter-sign">ลงเอยกับคนที่รอเเล้ว<br>พี่ไม่ทิ้งน้องหรอกหมูเด้ง ♡</p>
+          <p>ขอโทษที่บอกเลิกนะ ที่ทำให้ร้องให้ด้วย โอ๋ๆกอดกันนะ เค้าโอ๋อ้วนอ้วนเองงงงง</p>
+        </article>
+        <div class="flip-hint"><span>✦</span> ลองแตะรูปดูนะค้าบ <span>✦</span></div>
+        <div class="photo-grid">
+          <button class="flip-card" type="button" aria-label="พลิกดูข้อความหลังรูปที่ 4">
+            <span class="flip-inner"><span class="flip-front"><img src="assets/photo-4.webp" alt="รูปความทรงจำของเรา"><span>Kao rak Fan</span></span><span class="flip-back">ขออยู่จกพุงต่อหน่อย<br><small>ขอจิ้มจิ้มต่อด้วย 55555555 เอาแก้มอ้วนอ้วนมาหอมหน่อยยสิ้</small></span></span>
+          </button>
+          <button class="flip-card" type="button" aria-label="พลิกดูข้อความหลังรูปที่ 5">
+            <span class="flip-inner"><span class="flip-front"><img src="assets/photo-5.webp" alt="รูปความทรงจำของเรา"><span>kigtung janggg</span></span><span class="flip-back">แขนว่างไม่มีคนนอน มีคนอยากนอนนอนมั้ยน้า<br><small>แย่จังไม่มีคนนอน มีคนอยากกลับมานอนที่เดิมให้เค้ากอดมั้ย (ใส่เสื้อผ้านอนด้วยจ้า)</small></span></span>
+          </button>
+          <button class="flip-card" type="button" aria-label="พลิกดูข้อความหลังรูปที่ 6">
+            <span class="flip-inner"><span class="flip-front"><img src="assets/photo-6.webp" alt="รูปความทรงจำของเรา"><span>rak mak na</span></span><span class="flip-back">♡<br><small>ขอบคุณที่อ่านจนจบ ขอบคุณที่เลือกกันเหมือนเดิมนะ ซานต้าเอาเค้ามาคืนแล้วนะหมูหมู</small></span></span>
+          </button>
+        </div>
+        <footer class="closing">รักมากนะอ้วน <span>♡</span></footer>
+        <div class="page-bottom"><button class="quiet-button back-letter" type="button">← หน้าก่อนหน้า</button><span>02 / 02</span></div>
+      </section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
